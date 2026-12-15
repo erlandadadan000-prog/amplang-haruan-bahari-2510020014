@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak Amplang Haruan Bahari - 2510020014</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Amplang<span>Bahari</span></a>
+        <button class="hamburger" id="hamburger">&#9776;</button>
+        <nav>
+            <ul class="menu" id="menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="tentang.html">Tentang</a></li>
+                <li><a href="produk.html">Produk</a></li>
+                <li><a href="pesan.html">Pesan</a></li>
+                <li><a href="kontak.html" class="aktif">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="kontainer">
+        <section>
+            <h2 class="judul-bagian">Lokasi Cabang</h2>
+            <table class="tabel-produk">
+                <caption>Daftar Cabang Resmi Amplang Haruan Bahari</caption>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Nama Cabang</th>
+                        <th>Alamat</th>
+                        <th>Jam Buka</th>
+                        <th>Telepon</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Cabang Utama (Sultan Adam)</td>
+                        <td>Jl. Sultan Adam No. 45, RT 23, Banjarmasin</td>
+                        <td rowspan="2">08.00 – 21.00 WITA</td>
+                        <td>0812-3456-7890</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Cabang Ahmad Yani</td>
+                        <td>Jl. A. Yani KM 5.5 (Dekat TVRI), Banjarmasin</td>
+                        <td>0813-4567-8901</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Cabang Banjarbaru</td>
+                        <td>Jl. Panglima Batur No. 18, Banjarbaru</td>
+                        <td>09.00 – 21.00 WITA</td>
+                        <td>0852-3456-7892</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="5"><em>* Untuk pesanan rombongan/bus wisata, silakan hubungi nomor cabang minimal H-2.</em></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section>
+            <h2 class="judul-bagian">Kritik dan Saran</h2>
+            <form class="form-pesan" id="formKontak" action="#" method="post">
+                <fieldset>
+                    <legend>Formulir Kritik &amp; Saran Pelanggan</legend>
+                    <p>
+                        <label for="namaKontak">Nama Lengkap:</label><br>
+                        <input type="text" id="namaKontak" name="nama" placeholder="contoh: Ahmad Fauzi" required>
+                    </p>
+                    <p>
+                        <label for="emailKontak">Alamat Email:</label><br>
+                        <input type="email" id="emailKontak" name="email" placeholder="contoh: fauzi@email.com" required>
+                    </p>
+                    <p>
+                        <label for="kategori">Kategori:</label><br>
+                        <select id="kategori" name="kategori" required>
+                            <option value="">-- Pilih Kategori --</option>
+                            <option value="produk">Kualitas Produk (Amplang/Kerupuk)</option>
+                            <option value="pelayanan">Pelayanan Toko / Kurir</option>
+                            <option value="kemasan">Kemasan &amp; Kebersihan</option>
+                            <option value="lainnya">Lainnya</option>
+                        </select>
+                    </p>
+                    <p>
+                        Penilaian (1 - 5):<br>
+                        <input type="radio" id="nilai1" name="penilaian" value="1" required>
+                        <label for="nilai1">1</label>
+                        <input type="radio" id="nilai2" name="penilaian" value="2">
+                        <label for="nilai2">2</label>
+                        <input type="radio" id="nilai3" name="penilaian" value="3">
+                        <label for="nilai3">3</label>
+                        <input type="radio" id="nilai4" name="penilaian" value="4">
+                        <label for="nilai4">4</label>
+                        <input type="radio" id="nilai5" name="penilaian" value="5">
+                        <label for="nilai5">5</label>
+                    </p>
+                    <p>
+                        <label for="saran">Kritik &amp; Saran:</label><br>
+                        <textarea id="saran" name="saran" rows="5" cols="40" placeholder="Tuliskan masukan Anda di sini..." required></textarea>
+                    </p>
+                    <p>
+                        <input type="checkbox" id="setuju" name="setuju" value="ya" required>
+                        <label for="setuju">Saya bersedia dihubungi kembali oleh tim Amplang Haruan Bahari jika diperlukan</label>
+                    </p>
+                </fieldset>
+
+                <p id="pesanKontakError" class="error"></p>
+
+                <p>
+                    <button type="submit">Kirim Masukan</button>
+                    <button type="reset">Ulangi</button>
+                </p>
+            </form>
+
+            <div id="ringkasanKontak" class="ringkasan"></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>
+            Jl. Sultan Adam No. 45, Banjarmasin &middot;
+            WhatsApp: <a href="https://wa.me/6285752843343" target="_blank">0857-5284-3343</a>
+        </p>
+        <p>&copy; 2026 Amplang Haruan Bahari | Dibuat oleh Dadan Erlanda - 2510020014</p>
+    </footer>
+
+    <button type="button" id="keAtas" class="ke-atas" title="Kembali ke atas">&uarr;</button>
+    <script src="js/script.js"></script>
+</body>
+</html>
+```[cite: 113, 117, 119]
